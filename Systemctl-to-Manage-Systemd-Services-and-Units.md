@@ -40,6 +40,7 @@ Total forkers you can count with this formula **vCPUs * 2 + 1**
 10. `source bin/activate` activate the virtual environment 
 11. `sudo nginx -t` check the configuration file in nginx 
 12. `sudo service nginx restart`
+13. `diactivate` diactivate the venv
 
 
 
