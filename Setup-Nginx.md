@@ -64,4 +64,4 @@ timeout = 120
 ### Other commands that can help you
 `ps -ax | grep gunicorn `
 
-
+[Nginx Website ](http://nginx.org/en/docs/beginners_guide.html)
