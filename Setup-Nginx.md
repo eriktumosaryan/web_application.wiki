@@ -63,5 +63,6 @@ timeout = 120
 
 ### Other commands that can help you
 `ps -ax | grep gunicorn `
+Kill Process ```kill $(lsof -t -i:8080```
 
 [Nginx Website ](http://nginx.org/en/docs/beginners_guide.html)
