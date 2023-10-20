@@ -13,7 +13,8 @@ Open Disk Utility: And Follow to this link instructions  [Link](https://shotkit.
 ## 4. Steps to write Raspbian OS image file to SD cards:
 
 Find your SD card name such as **/dev/disk2** To do that you can type this command in terminal `diskutil list`
+
 <a href="https://drive.google.com/uc?export=view&id=<FILEID>"><img src="https://drive.google.com/uc?export=view&id=1HvAkrEwADuuYjfOyVcftNUBGJgD7PZfJ" style="width: 300px; max-width: 100%; height: 300px" title="Click to enlarge picture" />
 
-
+## 5. sudo dd bs=1M if=`Location/of/your/img/file` of=/dev/disk4
     
