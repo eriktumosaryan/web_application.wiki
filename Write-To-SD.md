@@ -15,7 +15,7 @@ Open Disk Utility: And Follow to this link instructions  [Link](https://shotkit.
 Find your SD card name such as **/dev/disk2** To do that you can type this command in terminal `diskutil list`
 
 <img src="https://drive.google.com/file/d/1HvAkrEwADuuYjfOyVcftNUBGJgD7PZfJ/view?usp=share_link" alt="GitHub Logo">
-
+![SomeTest](https://drive.google.com/uc?export=view&id=1HvAkrEwADuuYjfOyVcftNUBGJgD7PZfJ)
 
 
     
