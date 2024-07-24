@@ -32,7 +32,7 @@ Total forkers you can count with this formula **vCPUs * 2 + 1**
 5. Enable the service `sudo systemctl enable web_application`
 6. check the status `sudo systemctl status web_application.service`
 7. `sudo systemctl daemon-reload`
-8. start the service `sudo systemctl status web_application.service` and check again `check the status sudo systemctl status web_application.service`
+8. start the service `sudo systemctl start web_application.service` and check again `check the status sudo systemctl status web_application.service`
 9. Restart the server to check if you nginx server is working.``
 
 ## Commands that can help you 
