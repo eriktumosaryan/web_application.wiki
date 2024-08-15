@@ -17,7 +17,7 @@ After=network.target
 [Service]
 User=ubuntu
 Group=ubuntu
-WorkingDirectory=/home/ubuntu/web_application/web_application_venv
+WorkingDirectory=/home/ubuntu/web_application
 Environment="PATH=/home/ubuntu/web_application/web_application_venv/bin"
 ExecStart=/home/ubuntu/web_application/web_application_venv/bin/gunicorn --workers 4 --bind 127.0.0.1:8000 app:app
 Restart=always
