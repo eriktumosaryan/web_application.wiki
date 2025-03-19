@@ -6,7 +6,7 @@ To learn more you can follow to this [link](https://linuxhint.com/systemctl-ubun
 ## Create the service structure 
 
 1. To see the status of the systemctl type `sudo systemctl status`
-2. to create the file of the service s`udo systemctl --force --full edit web_application.service`
+2. to create the file of the service `sudo systemctl --force --full edit web_application.service`
 3. File need to be located `/etc/systemd/system/web_application.service`
 4. if you are using venv just add this to you service file 
 ```bash
@@ -32,7 +32,7 @@ Total forkers you can count with this formula **vCPUs * 2 + 1**
 5. Enable the service `sudo systemctl enable web_application`
 6. check the status `sudo systemctl status web_application.service`
 7. `sudo systemctl daemon-reload`
-8. start the service `sudo systemctl start web_application.service` and check again `check the status sudo systemctl status web_application.service`
+8. start the service `sudo systemctl start web_application.service` and check again check the status `sudo systemctl status web_application.service`
 9. Restart the server to check if you nginx server is working.``
 
 ## Commands that can help you 
@@ -40,7 +40,7 @@ Total forkers you can count with this formula **vCPUs * 2 + 1**
 10. `source bin/activate` activate the virtual environment 
 11. `sudo nginx -t` check the configuration file in nginx 
 12. `sudo service nginx restart`
-13. `diactivate` diactivate the venv
+13. `deactivate` deactivate the venv
 
 
 
